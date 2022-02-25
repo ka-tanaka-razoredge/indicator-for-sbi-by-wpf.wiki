@@ -7,3 +7,5 @@ You should adjust:
 ``
 Rectangle rectangle = new Rectangle(-1190, 265, 80, 40);
 ``
+
+rectangle is where you want to capture. 
