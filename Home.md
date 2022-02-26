@@ -20,4 +20,6 @@ rectangle is where you want to capture.
 
 [ターゲット フレームワーク モニカー オプション](https://docs.microsoft.com/ja-jp/windows/apps/desktop/modernize/desktop-to-uwp-enhance)
 
-(https://youtu.be/STNAOk_IiqE)
+[[https://youtu.be/STNAOk_IiqE]]
+
+[[https://codezine.jp/article/detail/10748]]
