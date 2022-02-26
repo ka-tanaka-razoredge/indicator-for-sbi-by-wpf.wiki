@@ -12,4 +12,12 @@ rectangle is where you want to capture.
 
 # references
 
-[[https://www.fenet.jp/dotnet/column/language/4633/]] 
+[[https://www.fenet.jp/dotnet/column/language/4633/]]
+
+[[https://qiita.com/FumiyaHr/items/13de3dcbd9b81d9d27f0]]
+
+[[https://www.moonmile.net/blog/archives/8584]]
+
+[ターゲット フレームワーク モニカー オプション](https://docs.microsoft.com/ja-jp/windows/apps/desktop/modernize/desktop-to-uwp-enhance)
+
+(https://youtu.be/STNAOk_IiqE)
