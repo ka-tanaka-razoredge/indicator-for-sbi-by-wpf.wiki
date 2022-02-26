@@ -12,10 +12,10 @@ rectangle is where you want to capture.
 
 # profiles
 
-``
+<pre>
 features:
   WPF
-``
+</pre>
 
 # references
 
