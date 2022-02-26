@@ -10,6 +10,13 @@ Rectangle rectangle = new Rectangle(-1190, 265, 80, 40);
 
 rectangle is where you want to capture.
 
+# profiles
+
+``
+features:
+  WPF
+``
+
 # references
 
 [[https://www.fenet.jp/dotnet/column/language/4633/]]
